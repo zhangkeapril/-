@@ -32,7 +32,7 @@ python -m http.server 8765 --directory site
 发布到 Surge 时，需要先在当前 shell 或 CI 密钥管理中设置 `SURGE_TOKEN`，不要把令牌写入代码或提交到仓库。然后在项目根目录运行：
 
 ```powershell
-python tools/publish_surge.py fx-daily.surge.sh site
+python tools/publish_surge.py fx-daily-zhangke.surge.sh site
 ```
 
 可先用 `--dry-run` 检查打包结果。正式发布前请确认域名归你所有，并检查即将发布的文件。

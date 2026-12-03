@@ -11,7 +11,7 @@
 
 用法：
   SURGE_TOKEN=<token> python tools/publish_surge.py [domain] [site_dir]
-默认 domain=fx-daily.surge.sh，site_dir=脚本上级目录。
+默认 domain=fx-daily-zhangke.surge.sh，site_dir=脚本上级目录。
 加 --dry-run 只检查打包结果，不上传。
 """
 from __future__ import annotations
@@ -28,7 +28,7 @@ import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-DOMAIN = sys.argv[1] if len(sys.argv) > 1 and not sys.argv[1].startswith("--") else "fx-daily.surge.sh"
+DOMAIN = sys.argv[1] if len(sys.argv) > 1 and not sys.argv[1].startswith("--") else "fx-daily-zhangke.surge.sh"
 SITE_DIR = Path(sys.argv[2]) if len(sys.argv) > 2 and not sys.argv[2].startswith("--") else ROOT
 DRY_RUN = "--dry-run" in sys.argv
 
