@@ -1,0 +1,13 @@
+# Local credentials and environment files
+.env
+.env.*
+!.env.example
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+
+# Local reference material and temporary captures
+_chart_paths.txt
+_jsfiddle_resp.html
+_upload_test.txt
